@@ -1,0 +1,23 @@
+Diferentes ideias para modos de jogo.
+
+
+## Foco em power ups
+
+Como a ideia do pogostick sugere, uma forma interessante de iterar em cima da fórmula do Mario é criar uma variedade de power ups que experimentam com o gameplay. Ao oferecer esses de forma diversa pelas fases – e criar formas de incentivar o jogador a trocar de power up – é possível explorar uma nova dimensão do framework que Mario fornece.
+
+Power ups que impactam a forma de movimento (que, em teoria, deveriam ser todos, já que é um jogo de plataforma) podem fornecer acesso a passagens secretas. Uma grande gama de power ups ajuda a camuflar o segredo.
+
+
+## 3 itens ao mesmo tempo
+
+Ter uma opção assim como Ocarina of Time ou Tunic de equipar X power ups (3 parece um número bom) ao mesmo tempo. Caso o jogador seja incentivado a trocar o item constantemente, a dinâmica entre os diferentes itens levará a situações caóticas.
+
+
+## Flutuar
+
+Ao cair, segurar o botão de correr para flutuar, como se tivesse a capa no Super Mario World. Se formos com a temática alien, poderia ser alguma forma de boost nos pés do jogador.
+
+![](https://lh3.googleusercontent.com/drive-viewer/AK7aPaD3e4k16T0DdUkr1WLxiGYpVH_SCyGJ4Z2B9SAvos5edGnDKE4YUZEcfK_dIxgwXucRJYXkn7jIxN0F50vosHUte1x6=s2560)
+
+
+## Inércia acentuada na movimentação do jogador
