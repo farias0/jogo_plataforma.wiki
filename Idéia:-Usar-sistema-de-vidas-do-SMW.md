@@ -1,1 +1,0 @@
-Ao morrer, perde uma vida e volta no começo (ou meio) da fase. Se perder todas as vidas, volta do último continue. Esses são escassos, alguns poucos espalhados pelo mundo do jogo. Isso adiciona um certo nível de tensão a experiência e valoriza “vidas” como recompensas. 
