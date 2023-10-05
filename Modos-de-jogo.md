@@ -1,14 +1,11 @@
 Diferentes ideias para modos de jogo.
 
-
-## Foco em power ups
-
-Como a ideia do pogostick sugere, uma forma interessante de iterar em cima da fórmula do Mario é criar uma variedade de power ups que experimentam com o gameplay. Ao oferecer esses de forma diversa pelas fases – e criar formas de incentivar o jogador a trocar de power up – é possível explorar uma nova dimensão do framework que Mario fornece.
+Uma forma interessante de iterar em cima da fórmula do Mario é criar uma variedade de power ups que experimentam com o gameplay. Ao oferecer esses de forma diversa pelas fases – e criar formas de incentivar o jogador a trocar de power up – é possível explorar uma nova dimensão do framework que Mario fornece.
 
 Power ups que impactam a forma de movimento (que, em teoria, deveriam ser todos, já que é um jogo de plataforma) podem fornecer acesso a passagens secretas. Uma grande gama de power ups ajuda a camuflar o segredo.
 
 
-## 3 itens ao mesmo tempo
+### 3 itens ao mesmo tempo
 
 Ter uma opção assim como Ocarina of Time ou Tunic de equipar X power ups (3 parece um número bom) ao mesmo tempo. Caso o jogador seja incentivado a trocar o item constantemente, a dinâmica entre os diferentes itens levará a situações caóticas.
 
@@ -21,3 +18,18 @@ Ao cair, segurar o botão de correr para flutuar, como se tivesse a capa no Supe
 
 
 ## Inércia acentuada na movimentação do jogador
+
+Um experimento para se fazer relacionado ao feel do controle do personagem é fazê-lo ter sua inércia acentuada. O personagem está sempre correndo, e ao mudar de direção sentirá o efeito da inércia através de uma animação prolongada (ideia: o personagem desliza na direção em que estava indo antes). 
+
+![](https://lh3.googleusercontent.com/drive-viewer/AK7aPaDC_y4z84U_gFfCmDAzamnMypdTz41blydoQsmlgIUYywdnzmS5m8jbVxa4uLMudKmygeMPxPFSQ-dXLEoMlaGgRLQoOg=s1600)
+
+
+## Pogostick
+
+Um status negativo onde o jogador fica pulando constantemente, como se estivesse em um pogostick. Isso representa um downgrade claro em relação ao modo de jogo normal, mas também leva a um tipo de gameplay diferente (e potencialmente tão divertido quanto).
+Dá pra se levar isso a todo um sistema de gameplay baseado em status de confusão assim.
+
+
+## Um (1) botão
+
+Quando A (botão de pulo) é segurado o personagem anda Ao soltar, ele pula Sem estar segurado A ele anda na velocidade de corrida
