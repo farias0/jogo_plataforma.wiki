@@ -1,1 +1,0 @@
-Ter uma opção assim como Ocarina of Time ou Tunic de equipar X power ups (3 parece um número bom) ao mesmo tempo. Caso o jogador seja incentivado a trocar o item constantemente, a dinâmica entre os diferentes itens levará a situações caóticas.
