@@ -1,1 +1,1 @@
-**TODO** passar algumas informações sobre build e dependência para cá.
+**TODO** passar algumas informações sobre build e dependências do README.md para ca.
