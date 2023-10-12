@@ -35,3 +35,7 @@ Dá pra se levar isso a todo um sistema de gameplay baseado em status de confus�
 ## Um (1) botão
 
 Quando o botão de pulo é segurado, o personagem também entra em modo de corrida. Ao soltar, ele pula. Sem estar segurando pulo ele anda na velocidade normal. É outro downgrade que pode levar a situações caóticas.
+
+## Angry Birds
+
+Ao apertar o botão de correr, o tempo para e o jogador consegue mirar uma direção para se jogar.
