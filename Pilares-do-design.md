@@ -1,4 +1,6 @@
-Essa página é uma tentativa de definir os pilares desse jogo, em ordem de importância.
+Os pilares desse jogo, em ordem de importância.
+
+Toda decisão criativa tem que, idealmente, ser informada por um desses pilares, ou, no mínimo, não contradizê-los.
 
 ## Game feel
 
