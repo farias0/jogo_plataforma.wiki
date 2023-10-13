@@ -38,4 +38,4 @@ Quando o botão de pulo é segurado, o personagem também entra em modo de corri
 
 ## Angry Birds
 
-Ao apertar o botão de correr, o tempo para e o jogador consegue mirar uma direção para se jogar.
+Ao apertar o botão de correr, o tempo desacelera (_não_ para, desacelerar mantém tensão) e o jogador consegue mirar uma direção para se jogar. 
