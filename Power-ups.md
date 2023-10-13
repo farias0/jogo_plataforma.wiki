@@ -1,4 +1,4 @@
-Diferentes ideias para modos de jogo.
+Diferentes ideias para power ups.
 
 Uma forma interessante de iterar em cima da fórmula do Mario é criar uma variedade de power ups que experimentam com o gameplay. Ao oferecer esses de forma diversa pelas fases – e criar formas de incentivar o jogador a trocar de power up – é possível explorar uma nova dimensão do framework que Mario fornece.
 
