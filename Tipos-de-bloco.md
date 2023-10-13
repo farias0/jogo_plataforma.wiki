@@ -1,0 +1,1 @@
+Videiras que permitem o jogador segurar enquanto o botão de correr está segurado.
