@@ -2,7 +2,7 @@ Página inicial da wiki do Jogo de Plataforma (nome a definir).
 
 Os [Pilares do Design](https://github.com/farias0/jogo_plataforma/wiki/Pilares-do-design) informam todos os aspectos criativos do jogo.
 
-### Repositórios de ideias
+# Repositórios de ideias
 
 [Power ups](https://github.com/farias0/jogo_plataforma/wiki/Power-ups) que alteram a forma com que o jogador controla.
 
