@@ -1,1 +1,1 @@
-## [Página inicial](https://github.com/farias0/jogo_plataforma/wiki)
+### [Página inicial](https://github.com/farias0/jogo_plataforma/wiki)
