@@ -22,4 +22,4 @@ O jogo não vai fazer muitas coisas, o que permite focar em acertar o que é imp
 
 ## Mistério
 
-O jogo vai possuir um senso de que existe algo a mais acontecendo, algum segredo não revelado. Esse senso deve ir além de ideias concretas, como fases secretas ou plot twists, ele deve se comunicar com o jogador a um nível intuitivo.
+O jogo vai possuir um senso de que existe algo a mais acontecendo, algum segredo não revelado. Esse senso deve ir além de ideias concretas, como sugestões de fases secretas ou plot twists -- ao invés disso ele deve se comunicar com o jogador a um nível intuitivo.
