@@ -5,3 +5,5 @@ Adjetivos interessantes: **eletrônica**, **dançável**, **noturna**, **misteri
 Referências:
 * The Knife - We Share Our Mother's Health
 * Animal Collective - My Girls (groove, paleta sonora).
+
+Experimentar com áudios ao contrário. Por si só eles soam não-musical demais, mas em pontos isolados, ou como samples em outras músicas, pode ajudar com um senso de estranheza.
