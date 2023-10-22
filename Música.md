@@ -7,3 +7,5 @@ Referências:
 * Animal Collective - My Girls (groove, paleta sonora).
 
 Experimentar com áudios ao contrário. Por si só eles soam não-musical demais, mas em pontos isolados, ou como samples em outras músicas, pode ajudar com um senso de estranheza.
+
+Usar vocais manipulados é uma forma de chegar em algo orgânico, mas não-humano, e provavelmente soará bem original.
