@@ -2,6 +2,7 @@ Diferentes ideias para power ups.
 
 Uma forma interessante de iterar em cima da fórmula do Mario é criar uma variedade de power ups que experimentam com o gameplay. Ao oferecer esses de forma diversa pelas fases – e criar formas de incentivar o jogador a trocar de power up – é possível explorar uma nova dimensão do framework que Mario fornece.
 
+
 ### Power ups e passagens secretas
 
 Power ups que impactam a forma de movimento (que, em teoria, deveriam ser todos, já que é um jogo de plataforma) podem fornecer acesso a passagens secretas. Uma grande gama de power ups ajuda a camuflar o segredo.
@@ -36,6 +37,23 @@ Dá pra se levar isso a todo um sistema de gameplay baseado em status de confus�
 
 Quando o botão de pulo é segurado, o personagem também entra em modo de corrida. Ao soltar, ele pula. Sem estar segurando pulo ele anda na velocidade normal. É outro downgrade que pode levar a situações caóticas.
 
+
 ## Angry Birds
 
-Ao apertar o botão de correr, o tempo desacelera (_não_ para, desacelerar mantém tensão) e o jogador consegue mirar uma direção para se jogar. 
+Ao apertar o botão de correr, o tempo desacelera (_não_ para, desacelerar mantém tensão) e o jogador consegue mirar uma direção para se jogar.
+
+
+## Montaria
+
+Um alienígena em quem você monta ao segurar o botão de correr.
+
+Ele cabeceia quem está na sua frente, como qualquer inimigo. Porém o seu movimento é mais difícil (como? rápido? escorregadio? idealmente seria algo divertido de controlar).
+
+Ao soltar o botão correr ele escapa e fica correndo de lá pra cá cabeceando todo mundo pelo seu caminho, incluindo o jogador.
+
+
+## Gancho
+
+Ao segurar o botão de correr o jogador solta um gancho em 45 graus na direção em que estiver olhando. Esse gancho permite o jogador se lançar pela fase.
+
+Esse power up seria interessante em fases com bastante verticalidade. 
