@@ -13,6 +13,7 @@ Power ups que impactam a forma de movimento (que, em teoria, deveriam ser todos,
 Ter uma opção assim como Ocarina of Time ou Tunic de equipar X power ups (3 parece um número bom) ao mesmo tempo. Caso o jogador seja incentivado a trocar o item constantemente, a dinâmica entre os diferentes itens levará a situações caóticas.
 
 
+
 ## Flutuar
 
 Ao cair, segurar o botão de correr para flutuar, como se tivesse a capa no Super Mario World. Se formos com a temática alien, poderia ser alguma forma de boost nos pés do jogador.
