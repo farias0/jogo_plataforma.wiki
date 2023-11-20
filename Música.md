@@ -1,5 +1,6 @@
 Essa página é uma tentativa de definir uma sonoridade para o jogo.
-________
+
+***
 
 A música tem um papel importante na ambientação do jogo, e no quão agradável ele será.
 
@@ -17,6 +18,10 @@ Referências:
 * Bjork - Discografia inteira
 * Duster; Have a Nice Life (p/ uma paleta diferente. Lento, escuro, triste, ritmo forte, pesado, guitarras)
 
-* Experimentar com áudios ao contrário. Por si só eles soam não-musical demais, mas em pontos isolados, ou como samples em outras músicas, pode ajudar com um senso de estranheza.
+***
 
-* Usar vocais manipulados é uma forma de chegar em algo orgânico, mas não-humano, e provavelmente soará bem original.
+Experimentar com áudios ao contrário. Por si só eles soam não-musical demais, mas em pontos isolados, ou como samples em outras músicas, pode ajudar com um senso de estranheza.
+
+***
+
+Usar vocais manipulados é uma forma de chegar em algo orgânico, mas não-humano, e provavelmente soará bem original.
