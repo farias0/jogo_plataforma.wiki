@@ -1,5 +1,7 @@
 Página inicial da wiki do Jogo de Plataforma (nome a definir).
 
+- [Controles](https://github.com/farias0/jogo_plataforma/wiki/Controles) do jogo e editor.
+
 Os [Pilares do Design](https://github.com/farias0/jogo_plataforma/wiki/Pilares-do-design) informam todos os aspectos criativos do jogo.
 
 # Repositórios de ideias
