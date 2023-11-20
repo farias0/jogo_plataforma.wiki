@@ -2,7 +2,7 @@
 
 * **Z**: Segurar p/ correr
 * **X**: Pula, seleciona uma fase
-* **Setas*: Anda
+* **Setas**: Anda
 
 * **Enter**: Pausa o jogo
 * **Backspace**: Sai da fase
