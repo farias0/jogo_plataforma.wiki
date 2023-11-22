@@ -15,6 +15,7 @@
 * **Mouse esquerdo**: Usa itens do editor
 * **O + mouse esquerdo**: Reposiciona a origem do jogador
 * **Espaço + mouse esquerdo**: Reposiciona o jogador na fase (em editor ou debug)
+* **CTRL + mouse esquerdo**: Seleciona entidades. Permite removê-las em massa.
 
 ## Câmera (disponível em modo editor ou debug)
 
