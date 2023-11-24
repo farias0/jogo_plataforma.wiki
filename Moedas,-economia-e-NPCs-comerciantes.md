@@ -2,7 +2,7 @@
 
 Moedas são úteis para guiar o jogador pela fase e para criar pequenos desafios. O jogador será eventualmente condicionado a procurar o caminho principal (ou caminhos principais) com base nas moedas, e segredos em espaços sem moedas. Isso pode ser usado pelo design do jogo.
 
-Ao contrário de, por exemplo, Mario, aqui as moedas podem não respawnarem. Isso as deixa mais valiosas e evita farm.
+Ao contrário de, por exemplo, Mario, aqui as moedas podem não respawnarem. Isso as deixa mais valiosas e evita farm. Ela se torna um agente de incentivo extra à exploração.
 
 ## Comerciantes
 
