@@ -1,10 +1,12 @@
 Algumas ideias soltas a serem consideradas.
 
+## Névoa da guerra
+
+Uma névoa cobre a parte não liberada do overworld. Isso é valiosíssimo para o senso de exploração e mistério.
 
 ## Usar sistema de vidas do SMW
 
 Ao morrer, perde uma vida e volta no começo (ou meio) da fase. Se perder todas as vidas, volta do último continue. Esses são escassos, alguns poucos espalhados pelo mundo do jogo. Isso adiciona um certo nível de tensão a experiência e valoriza “vidas” como recompensas.
-
 
 ## Passagens secretas que são explicadas por NPCs
 
