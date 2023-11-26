@@ -1,8 +1,9 @@
 ## Jogo
 
+* **Setas**: Anda
 * **Z**: Segurar p/ correr
 * **X**: Pula, seleciona uma fase
-* **Setas**: Anda
+* **C**: Coloca um checkpoint na fase
 
 * **Enter**: Pausa o jogo
 * **Backspace**: Sai da fase
@@ -27,4 +28,5 @@
 * **F2**: Ativa modo debug
 * **Mouse esquerdo**: Ativa informações sobre entidade (em modo debug)
 * **F5**: Ativa fundo
+* **[Números]**: Poderes
 
