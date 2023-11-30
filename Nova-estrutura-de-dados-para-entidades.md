@@ -4,9 +4,13 @@
 
 Um array bidimensional representando uma grade, cujas células possuem uma lista encadeada de entidades, é baseado na posição da entidade, e permite múltiplas entidades por célula da grade.
 
+A busca por entidades que colidem com um dado hitbox podem acontecer dentro de um raio da sua posição. Se o raio for grande o suficiente é garantido ele cobrir todas as colisões possíveis. (Esse raio pode ser dinâmico, baseado nas dimensões da própria entidade.)
+
+Podem existir listas encadeadas em paralelo guardando todas as entidades, justamente como ela existe hoje, só para os casos em que se quer percorrer o conjunto de todas as entidades. Ela adicionaria recursos extras para manter (adicionar, remover, buscar).
+
 ### Considerações
 
-**Movimentação de entidades envolveria a constante adição e remoção dessas entidades das listas presentes em cada célula. Em um jogo dinâmico como esse, isso não é um preço alto a se pagar?**
+Movimentação de entidades envolveria a constante adição e remoção dessas entidades das listas presentes em cada célula. Em um jogo dinâmico como esse, isso não é um preço alto a se pagar, tanto em termos de performance quanto de complexidade de código?
 
 Esses array bidimensionais ficariam alocados durante toda a vida do programa. É necessário estimar o tamanho na memória p/ certas dimensões, para comparar o tradeoff velocidade/memória.
 
