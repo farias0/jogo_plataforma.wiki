@@ -1,5 +1,7 @@
 * As checagens críticas do jogo, que acontecem todo frame, geralmente são para colisões entre hitboxes. Logo é extremamente conveniente uma estrutura de dados para as entidades cujo tempo de acesso seja baseado na posição da entidade na cena.
 
+**IMPORTANTE:** Essa ED só deve ser implementada quando a performance começar a se tornar um problema. Estruturas de dados são otimizações, e otimização prematura existe.
+
 # Array 2D de listas encadeadas
 
 Um array bidimensional representando uma grade, cujas células possuem uma lista encadeada de entidades, é baseado na posição da entidade, e permite múltiplas entidades por célula da grade.
