@@ -1,5 +1,9 @@
 Algumas ideias soltas a serem consideradas.
 
+## Explosões!
+
+Explosões causam caos na fase. Seria legal um bloco ou mecanismo que "explodisse" empurrando tudo. Poderiam ser criados cenários em que inimigos, elementos da fase e até o jogador começassem a ser jogados pela fase, criando situações caóticas e divertidas.
+
 ## Névoa da guerra
 
 Uma névoa cobre a parte não liberada do overworld. Isso é valiosíssimo para o senso de exploração e mistério.
