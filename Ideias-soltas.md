@@ -23,11 +23,3 @@ Quicar na cabeça dos inimigos é uma excelente mecânica e pode ser incentivada
 ## Arquitetura viva
 
 Uma forma interessante de gerar um senso de estranheza é mudar, de repente e sem alarde, a arquitetura de um lugar com o qual o jogador está familiarizado. Talvez uma das primeiras fases, que por qualquer razão exigiu que o jogador tivesse passado por ela pelo menos duas vezes antes, de repente tem uma porta que leva para um lugar diferente do que ela levava. Talvez buscar uma sensação de que o mundo está vivo.
-
-## QR Code versão para celular
-
-Se for possível exportar todos os dados da fase via QR Code, isso seria um jeito legal de utilizar o editor no produto final sem mexer com servidor ou qualquer tipo de netcode.
-
-Raylib pode ser usado em apps Android e WebAssembly. Uma versão de navegador em que as pessoas podem criar fases e enviá-las via QR code para as pessoas jogarem no celular seria legal.
-
-Uma versão de celular EXIGIRIA controles simples (idealmente entre 1 e 2 botões além do direcional).
