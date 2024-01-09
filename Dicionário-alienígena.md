@@ -1,0 +1,7 @@
+Caixas de diálogo poderiam suportar que certas palavras tivessem traduções alternativas. Ao passar o mouse sobre uma palavra destacada poderiam aparecer traduções alternativas das palavras. Essas traduções alternativas poderiam dar um novo contexto para certas falas, o que poderia funcionar como soluções para puzzles. Se bem escritas, esse sistema pode conter piadas (preferível) ou fragmentos narrativos.
+
+Traduções alternativas podem ser liberadas através de algum item. Isso permite que o jogador tenha entrado em contato com o puzzle sem ter percebido, o que é divertido.
+
+Esses itens podem representar traduções de palavras individuais, o que representa mais conteúdo, porém é mais confuso: Como o jogador vai saber qual palavra foi traduzida? Ou, de forma contrária, um item pode representar um conjunto de traduções. Nesse cenário ele seria análogo aos mapas do Elden Ring, com um deles liberando conteúdo dentro de uma área.
+
+Quando ao item que representa a tradução, a metáfora óbvia é um dicionário (talvez um léxico?). Mas uma ideia mais criativa está na direção de criaturas alienígenas, talvez vermes, que entram no seu corpo e te ajudam a entrar em sintonia com aquele mundo. E se, ao invés do alienígena entrar em você, você entrasse no alienígena? E se ele te engolisse e te ejetasse do corpo dele, e isso te desse esse conhecimento?
