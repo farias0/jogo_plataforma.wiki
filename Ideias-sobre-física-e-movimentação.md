@@ -1,3 +1,4 @@
+Maioria das ideias extraídas de _**Can I Remake Super Mario World in Godot?**_ https://www.youtube.com/watch?v=u2fwxuHZXIA&list=WL&index=44&t=734s
 
 P-METER
 - Em Mario 3/Mario World, ao segurar o botão de correr começa-se a encher um medidor do P-METER.
