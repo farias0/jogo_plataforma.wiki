@@ -10,7 +10,7 @@ Esses parâmetros da Camera são configurados pelo módulo Render em FullscreenT
 
 # Borderless
 
-Para tela cheia optou-se pelo modo borderless. Nele, a janela do jogo muda para a resolução do desktop, ao invés de alterar a resolução do desktop em si. Isso permite o uso de ultrawide para o editor, e que a interface do editor faça uso da resolução extra disponível. Porém ele exige que o jogo reajuste a escala e o posicionamento dos sprites e outro elementos ao desenhá-lo.
+Para tela cheia optou-se pelo modo borderless. Nele, a janela do jogo muda para a resolução do desktop, ao invés de alterar a resolução do desktop em si. Isso permite o uso de ultrawide para o editor, e que a interface do editor faça uso da resolução extra disponível. Porém ele exige que o jogo reajuste a escala e o posicionamento dos sprites e outro elementos ao desenhá-lo, que são feitos pela Camera.
 
 # Ubuntu e WindowSizeCallback()
 
