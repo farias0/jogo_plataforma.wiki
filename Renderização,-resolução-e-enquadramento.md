@@ -21,3 +21,11 @@ _Considerar usar esses parâmetros dinâmicos, lembrando que essas funções sã
 # Situação atual no Switch
 
 Em 04/05/2024, no Switch, ao colocar a tela cheia, o _viewport_ do jogo diminui, mantendo a escala de desenho 1:1. Ao debugar, vi que ao ligar a tela cheia a escala de resolução da Camera estava em 1. Isso é porque ao chamar CameraAdjustForFullscreen() a resolução lida pela API do Raylib ainda mostrava como a nativa do jogo. E ao desligar a tela cheia, mostrava a resolução da janela borderless. Aparentemente existe um atraso ainda maior que 1 frame para chamar WindowSizeCallback() -- ou é um problema diferente.
+
+# Notas
+
+- Fora da tela cheia, GetScreenWidth/Height() retorna a resolução interna do jogo no Linux, e o tamanho efetivo da janela no Windows. Ou seja, se por algum motivo a janela tem um tamanho diferente da resolução interna (por exemplo, se a resolução do desktop for menor que ela), no Windows esse valor vai diferir da resolução interna.
+
+- No Ubuntu, no modo tela cheia borderless as barras de tarefa continuam aparecendo. No Switch vai ficar feio.
+
+- Dado que às vezes a janela (em modo janela) não corresponde a resolução interna do jogo, será que seria interessante sempre aplicar escala de fullscreen na câmera? 
