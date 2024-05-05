@@ -34,7 +34,9 @@ _Considerar usar esses parâmetros dinâmicos, lembrando que essas funções sã
 
 ## SetWindowSize()
 
-Adicionar o SetWindowSize() na inicialização, para consertar o problema do Windows, fez com que o jogo quebrasse no Ubuntu em resoluções menores que a nativa ao togglar várias vezes a tela cheia.
+Adicionar o SetWindowSize() na inicialização, para consertar o problema do Windows, causou alguns problemas no Ubuntu:
+- Com a tela em 1080p após togglar tela cheia precisa dar 2 alt+tabs para recuperar o foco da janela. SetWindowFocused() não adianta.
+- Em resoluções menores que a nativa do jogo, ao togglar várias vezes a tela cheia, a renderização quebra feio.
 
 Remover essa chamada talvez resolva esse problema (faltou testes), mas faz com que as barras de tarefa continuem aparecendo até em tela cheia.
 
