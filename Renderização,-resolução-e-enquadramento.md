@@ -12,20 +12,32 @@ Esses parâmetros da Camera são configurados pelo módulo Render em FullscreenT
 
 Para tela cheia optou-se pelo modo borderless. Nele, a janela do jogo muda para a resolução do desktop, ao invés de alterar a resolução do desktop em si. Isso permite o uso de ultrawide para o editor, e que a interface do editor faça uso da resolução extra disponível. Porém ele exige que o jogo reajuste a escala e o posicionamento dos sprites e outro elementos ao desenhá-lo, que são feitos pela Camera.
 
-# Ubuntu e WindowSizeCallback()
+# Windows cortando a janela
+
+Por algum motivo o Windows insiste em dimensionar a janela na vertical para um pouco menor do que 1080p no meu monitor 1080p, quando em modo janela.
+
+Após entrar e sair do modo janela a imagem só fica cortada um pouco em baixo, o que é aceitável, e dá pra consertar usando SetWindowMinSize(), caso queira.
+
+Porém o problema real é quando o jogo é iniciado em modo janela, antes de ter feito qualquer toggle: Por algum motivo a renderização é deslocada pra cima, dessincronizando ela da lógica interna do jogo, quebrando assim as interações com o mouse.
+
+Isso foi remediado combinando um SetWindowMinSize() com um SetWindowSize() durante a criação da janela.
+
+# Linux
+
+Em 05/05/2024 foi decidido pausar o suporte ao Linux, dado os inúmeros problemas com telas, janelas e resoluções. Vale a pena ver como o jogo se comporta com o Wine.
+
+## WindowSizeCallback() atrasado
 
 Ao ativar o modo tela cheia borderless, a resolução como mostrada pelo Raylib em GetScreenWidth/Height() é alterada imediatamente. Porém no Ubuntu, por alguma razão, isso leva um frame a mais (WindowSizeCallback() é a função que recebe atraso ao ser chamada no Ubuntu). Esses parâmetros são atributos da câmera (ou seja, não são dinâmicos), por isso o módulo Render possui uma gambiarra tem FullscreenToogle() para atrasar a configuração deles.
 
 _Considerar usar esses parâmetros dinâmicos, lembrando que essas funções são chamadas inúmeras vezes por frame._
 
-# Situação atual no Switch
+## SetWindowSize()
+
+Adicionar o SetWindowSize() na inicialização, para consertar o problema do Windows, fez com que o jogo quebrasse no Ubuntu em resoluções menores que a nativa ao togglar várias vezes a tela cheia.
+
+Remover essa chamada talvez resolva esse problema (faltou testes), mas faz com que as barras de tarefa continuem aparecendo até em tela cheia.
+
+## Situação atual no Switch
 
 Em 04/05/2024, no Switch, ao colocar a tela cheia, o _viewport_ do jogo diminui, mantendo a escala de desenho 1:1. Ao debugar, vi que ao ligar a tela cheia a escala de resolução da Camera estava em 1. Isso é porque ao chamar CameraAdjustForFullscreen() a resolução lida pela API do Raylib ainda mostrava como a nativa do jogo. E ao desligar a tela cheia, mostrava a resolução da janela borderless. Aparentemente existe um atraso ainda maior que 1 frame para chamar WindowSizeCallback() -- ou é um problema diferente.
-
-# Notas
-
-- Fora da tela cheia, GetScreenWidth/Height() retorna a resolução interna do jogo no Linux, e o tamanho efetivo da janela no Windows. Ou seja, se por algum motivo a janela tem um tamanho diferente da resolução interna (por exemplo, se a resolução do desktop for menor que ela), no Windows esse valor vai diferir da resolução interna.
-
-- No Ubuntu, no modo tela cheia borderless as barras de tarefa continuam aparecendo. No Switch vai ficar feio.
-
-- Dado que às vezes a janela (em modo janela) não corresponde a resolução interna do jogo, será que seria interessante sempre aplicar escala de fullscreen na câmera? 
