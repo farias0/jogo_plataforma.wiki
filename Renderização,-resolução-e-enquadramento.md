@@ -43,3 +43,7 @@ Remover essa chamada talvez resolva esse problema (faltou testes), mas faz com q
 ## Situação atual no Switch
 
 Em 04/05/2024, no Switch, ao colocar a tela cheia, o _viewport_ do jogo diminui, mantendo a escala de desenho 1:1. Ao debugar, vi que ao ligar a tela cheia a escala de resolução da Camera estava em 1. Isso é porque ao chamar CameraAdjustForFullscreen() a resolução lida pela API do Raylib ainda mostrava como a nativa do jogo. E ao desligar a tela cheia, mostrava a resolução da janela borderless. Aparentemente existe um atraso ainda maior que 1 frame para chamar WindowSizeCallback() -- ou é um problema diferente.
+
+# Raylib 5 e SDL
+
+[Raylib 5 adicionou suporte a SDL](https://github.com/raysan5/raylib/releases), talvez trocar o backend por um mais padrão de indústria resolva muitos dos problemas. 
