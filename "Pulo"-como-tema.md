@@ -16,6 +16,6 @@ Uma possível ideia para o personagem principal é um adulto com um trabalho de 
 
 Assim, o seu arco narrativo principal precisaria ser construído ao redor da ideia de ter encontrado esse lugar mágico.
 
-Talvez o jogo poderia começar com ele com medo e querendo voltar pra casa, e lentamente ir se acostumando e gostando mais desse mundo.
+Isso pode servir como um comentário sobre escapismo, elegantemente se amarrando com as razões pelas quais nós jogamos video games.
 
-A ideia de o mundo do jogo representar um lugar mágico pode servir como um comentário sobre escapismo, elegantemente se amarrando com as razões pelas quais nós jogamos video games.
+Talvez o jogo poderia começar com ele com medo e querendo voltar pra casa, e lentamente ir se acostumando e gostando mais desse mundo. Talvez o jogador pode ter a opção de terminar o jogo mais cedo (digamos, na metade) ao completar os requisitos para sair desse mundo, fechando assim um arco narrativo de aceitação. Porém, ao continuar o save, a segunda metade do jogo se desenrola, desenvolvendo mais os temas de escapismo.
