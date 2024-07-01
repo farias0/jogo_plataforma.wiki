@@ -56,4 +56,11 @@ Ao soltar o botão correr ele escapa e fica correndo de lá pra cá cabeceando t
 
 Ao segurar o botão de correr o jogador solta um gancho em 45 graus na direção em que estiver olhando. Esse gancho permite o jogador se lançar pela fase.
 
-Esse power up seria interessante em fases com bastante verticalidade. 
+Esse power up seria interessante em fases com bastante verticalidade.
+
+
+## Ataque caregado
+
+Um power up que dá um ataque ao jogador que deve ser carregado ao matar inimigos.
+
+Por exemplo: Ao matar 3 inimigos, um contador enche, liberando uma explosão que o jogador pode ativar com um botão. Isso é uma ferramenta perfeita para escapar de situações delicadas (como muitos inimigos cercando o jogador). Porém esses são justamente as situações em que o jogador vai estar mais passivo de tomar decisões precipitadas, e essa explosão virando então uma fonte de caos (talvez empurrando objetos que podem quicar e voltar no jogador, como os cascos de tartaruga do Mario).
