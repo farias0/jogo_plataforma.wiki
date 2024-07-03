@@ -1,6 +1,17 @@
-Ideias para medalhões:
-* Multiplicadores para parâmetros do movimento (vel. base, vel. correndo, aceleração, inércia, altura de pulo)
-* Power ups (planador, gancho)
-* Variação de power ups (gancho com retração/extensão, planador com boost, planador com ataque)
-* Pulo mais alto ao quicar de inimigos
+## Multiplicadores
+
+* Velocidade base
+* Velocidade correndo
+* Aceleração
+* Inércia
+* Altura de pulo
+* Altura do quique em inimigos (incremento progressivo?)
+
+## Power ups
+
+* Gancho
+* Gancho com retração e extensão
+* Gancho com lançamento
+* Planador
+* Planador com pound (estilo Mario 64)
 * Escudo
