@@ -64,3 +64,8 @@ Esse power up seria interessante em fases com bastante verticalidade.
 Um power up que dá um ataque ao jogador que deve ser carregado ao matar inimigos.
 
 Por exemplo: Ao matar 3 inimigos, um contador enche, liberando uma explosão que o jogador pode ativar com um botão. Isso é uma ferramenta perfeita para escapar de situações delicadas (como muitos inimigos cercando o jogador). Porém esses são justamente as situações em que o jogador vai estar mais passivo de tomar decisões precipitadas, e essa explosão virando então uma fonte de caos (talvez empurrando objetos que podem quicar e voltar no jogador, como os cascos de tartaruga do Mario).
+
+
+## Rolar
+
+O jogador vira uma roda que destrói os inimigos pelo caminho, sendo difícil de controlar. Talvez crie mecânicas legais com as rampas e o gancho.
